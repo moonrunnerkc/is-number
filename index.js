@@ -14,5 +14,8 @@ module.exports = function(num) {
   if (typeof num === 'string' && num.trim() !== '') {
     return Number.isFinite ? Number.isFinite(+num) : isFinite(+num);
   }
+  if (typeof num === 'bigint') {
+    return true;
+  }
   return false;
 };

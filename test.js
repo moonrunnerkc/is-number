@@ -157,3 +157,9 @@ describe('regression: numeric-prefixed strings', function() {
     assert(!isNumber('3a'), 'expected "3a" to not be a number');
   });
 });
+
+describe('bigint', function() {
+  it('treats a bigint as a number', function() {
+    assert(isNumber(10n), 'expected 10n to be a number');
+  });
+});
