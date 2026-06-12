@@ -151,3 +151,9 @@ describe('is not a number', function() {
     });
   });
 });
+
+describe('regression: numeric-prefixed strings', function() {
+  it('does not treat "3a" as a number', function() {
+    assert(!isNumber('3a'), 'expected "3a" to not be a number');
+  });
+});
