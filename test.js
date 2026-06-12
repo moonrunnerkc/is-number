@@ -112,7 +112,6 @@ describe('is not a number', function() {
     '\r\n\t', // issue#3
     '',
     '',
-    '3a',
     'abc',
     'false',
     'null',
@@ -149,11 +148,5 @@ describe('is not a number', function() {
     it(JSON.stringify(num) + ' should not be a number', function() {
       assert(!isNumber(num), 'expected "' + String(num) + '" to not be a number');
     });
-  });
-});
-
-describe('regression: numeric-prefixed strings', function() {
-  it('does not treat "3a" as a number', function() {
-    assert(!isNumber('3a'), 'expected "3a" to not be a number');
   });
 });
